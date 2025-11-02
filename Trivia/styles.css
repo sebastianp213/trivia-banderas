@@ -1,0 +1,21 @@
+body{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.container{
+    display: grid;
+    border: 1px solid black;
+    grid-template: 1fr 1fr / 1fr 1fr;   
+    width: 70%;
+    height: auto;
+    margin: auto;
+    
+}
+
+button{
+   font-size: 8em;
+   
+}
